@@ -1,0 +1,8 @@
+Antigravity AI is a powerful assistant developed by Google Deepmind.
+RAG stands for Retrieval-Augmented Generation, a technique to ground LLMs in external data.
+FastAPI is a modern, fast (high-performance), web framework for building APIs with Python 3.8+.
+The sentence-transformers library provides state-of-the-art embeddings for text-similarity search.
+FAISS (Facebook AI Similarity Search) is a library for efficient similarity search and clustering of dense vectors.
+Hallucinations in LLMs are responses that are factually incorrect or ungrounded in the source documents.
+The all-MiniLM-L6-v2 model is a compact and efficient sentence transformer for embedding generation.
+Cosine similarity is a measure of similarity between two non-zero vectors of an inner product space.
